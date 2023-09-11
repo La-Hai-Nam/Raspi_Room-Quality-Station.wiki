@@ -1,0 +1,12 @@
+# Finalization
+
+## [Member Contributions](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Member-Contributions)
+
+## Operating Manual
+
+Refer to the [Operating_Manual.pdf](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/blob/main/Documentation/Operating_Manual.pdf) which can be found in the repository under Documentation or by opening the link.
+
+## Poster
+
+Refer to the
+[PCSE_Plakat_TeamD.pdf](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/blob/main/Documentation/PCSE_Plakat_TeamD.pdf) which can be found in the repository under Documentation or by opening the link.
