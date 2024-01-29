@@ -1,40 +1,40 @@
 [Home](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/home)
 
-[1 Planning](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Planning)
+[1 Planning](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Planning)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Project objectives](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Planning#project-objectives)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Project objectives](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Planning#project-objectives)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Schedule](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Planning#schedule)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Schedule](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Planning#schedule)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Way of working](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Planning#way-of-working)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Way of working](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Planning#way-of-working)
  
-[2 Concept](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Concept)
+[2 Concept](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Concept)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Use-cases](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Concept#use-cases)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Use-cases](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Concept#use-cases)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Hardware concept](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Concept#hardware-concept)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Hardware concept](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Concept#hardware-concept)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Hardware/Software mapping](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Concept#hardwaresoftware-mapping)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Hardware/Software mapping](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Concept#hardwaresoftware-mapping)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Traceability table](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Concept#traceability-table)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Traceability table](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Concept#traceability-table)
 
-[3 Design](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Design)
+[3 Design](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Design)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Changes after milestone 1](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Design#changes-after-milestone-1-presentation)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Changes after milestone 1](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Design#changes-after-milestone-1-presentation)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Component list](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Design#component-list)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Component list](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Design#component-list)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Operating mode diagram](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Design#operating-mode-diagram)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Operating mode diagram](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Design#operating-mode-diagram)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Operating concept](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Design#operating-concept)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Operating concept](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Design#operating-concept)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Schematic](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Design#schematic)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Schematic](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Design#schematic)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Visual schematic](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Design#visual-schematic)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Visual schematic](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Design#visual-schematic)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Interface](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Design#interface)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Interface](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Design#interface)
 
-[4 Implementation](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Implementation)
+[4 Implementation](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Implementation)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Sensor Implementation](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/wikis/Implementation/Sensor-Implementation)
 
@@ -50,14 +50,14 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Putting it all together](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/wikis/Implementation/Putting-it-all-together)
 
-[5 Test](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Test)
+[5 Test](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Test)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Test specification](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Test#test-specification)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Test specification](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Test#test-specification)
 
-[6 Finalization](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Finalization)
+[6 Finalization](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Finalization)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Member Contributions](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Member-Contributions)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Operating Manual](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/blob/main/Documentation/Operating_Manual.pdf)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Operating Manual](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Finalization#operating-manual)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Poster](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/blob/main/Documentation/PCSE_Plakat_TeamD.pdf)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Poster](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Finalization#poster)
