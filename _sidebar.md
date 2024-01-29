@@ -56,7 +56,7 @@
 
 [6 Finalization](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Finalization)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Member Contributions](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Member-Contributions)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Member Contributions](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Member-Contributions)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Operating Manual](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Finalization#operating-manual)
 
