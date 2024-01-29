@@ -36,19 +36,19 @@
 
 [4 Implementation](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Implementation)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Sensor Implementation](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/wikis/Implementation/Sensor-Implementation)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Sensor Implementation](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Sensor-Implementation)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Display Implementation](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/wikis/Implementation/Display-Implementation)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Display Implementation](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Display-Implementation)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Button Implementation (GPIO polling) (obsolete) ](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/wikis/Implementation/Button-Implementation-(GPIO-Polling)-(obsolete))
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Button Implementation (GPIO polling) (obsolete) ](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Button-Implementation-(GPIO-Polling)-(obsolete))
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Button Implementation (GPIO interrupts)](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/wikis/Implementation/Button-Implementation-(GPIO-interrupts))
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Button Implementation (GPIO interrupts)](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Button-Implementation-(GPIO-interrupts))
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Buzzer Implementation](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/wikis/Implementation/Buzzer-Implementation)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Buzzer Implementation](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Buzzer-Implementation)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Start and Shutdown Implementation](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/wikis/Implementation/Start-and-Shutdown-Implementation)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Start and Shutdown Implementation](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Start-and-Shutdown-Implementation)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Putting it all together](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/wikis/Implementation/Putting-it-all-together)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Putting it all together](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Putting-it-all-together)
 
 [5 Test](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Test)
 
