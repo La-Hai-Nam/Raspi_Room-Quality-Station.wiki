@@ -1,4 +1,4 @@
-[Home](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/home)
+[Home](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki)
 
 [1 Planning](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Planning)
 
