@@ -1,6 +1,6 @@
 # Finalization
 
-## [Member Contributions](https://gitlab.rz.htw-berlin.de/c71_cse/2022ws_team4/-/wikis/Member-Contributions)
+## [Member Contributions](https://github.com/La-Hai-Nam/Raspi_Room-Quality-Station/wiki/Member-Contributions)
 
 ## Operating Manual
 
